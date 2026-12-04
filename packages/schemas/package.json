@@ -104,7 +104,7 @@
     "@jspsych/plugin-webgazer-init-camera": "^2.1.0",
     "@jspsych/plugin-webgazer-validate": "^2.1.0",
     "@kurokida/jspsych-psychophysics": "5.1.0",
-    "jspsych": "^8.3.0",
+    "jspsych": "^8.4.0",
     "webgazer": "^3.5.3"
   },
   "types": "dist/src/index.d.ts"
