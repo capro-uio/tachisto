@@ -57,7 +57,7 @@
   "devDependencies": {
     "@jspsych/plugin-html-keyboard-response": "^2.0.0",
     "ajv": "^8.20.0",
-    "jspsych": "^8.3.0",
+    "jspsych": "^8.4.0",
     "playwright": "^1.65.0"
   },
   "types": "dist/src/index.d.ts"
